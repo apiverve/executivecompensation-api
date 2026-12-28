@@ -1,6 +1,6 @@
 name: apiverve_executivecompensation
 description: "Executive Compensation returns the pay-versus-performance table US companies file in their proxy statements: CEO total compensation from the Summary Compensation Table, compensation actually paid, the average for the other named executive officers, and total shareholder return against the peer group, per fiscal year from 2020. Look up by stock ticker or SEC CIK."
-version: 1.2.8
+version: 1.2.9
 homepage: https://apiverve.com/marketplace/executivecompensation?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/executivecompensation-api/tree/main/dart
 
